@@ -1,0 +1,126 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-05-11",
+  "templates": [
+    {
+      "id": "cyberpunk-street",
+      "name": "赛博朋克街头",
+      "genre": "cyberpunk",
+      "description": "赛博朋克题材 + 冷硬颓废文风 + 高科技低生活基底",
+      "author": "vivy1024",
+      "tags": ["赛博朋克", "义体", "企业", "反抗"],
+      "version": "1.0.0",
+      "bundle": {
+        "promptInjection": "使用冷硬颓废语言，围绕义体改造、企业阴谋、底层反抗展开，重点检查技术代价、社会结构和人性边界探讨。",
+        "toneId": "austere-pragmatic",
+        "settingBaseId": "near-future-industrial-scifi",
+        "logicRiskIds": ["technology-boundary", "institution-response", "economy-resource", "character-motivation"],
+        "compatibleGenres": ["cyberpunk"],
+        "difficulty": "medium",
+        "prerequisites": ["作者需要明确技术水平、企业权力结构和义体改造的代价体系"],
+        "suitableFor": ["街头佣兵", "企业间谍", "黑客反抗"],
+        "notSuitableFor": ["无科技元素的古代背景", "轻松日常"]
+      }
+    },
+    {
+      "id": "classical-travel-xianxia",
+      "name": "古典穿越仙侠",
+      "genre": "xianxia",
+      "description": "穿越仙侠 + 古典雅致文风 + 东方仙道世界基底",
+      "author": "vivy1024",
+      "tags": ["仙侠", "穿越", "古典", "修仙"],
+      "version": "1.0.0",
+      "bundle": {
+        "promptInjection": "使用古典雅致语言，围绕修仙求道、宗门争斗、天地大劫展开，重点检查境界体系合理性、法宝灵材一致性和因果报应逻辑。",
+        "toneId": "classical-elegant",
+        "settingBaseId": "eastern-immortal-cultivation",
+        "logicRiskIds": ["power-system-consistency", "character-motivation", "world-rule-violation"],
+        "compatibleGenres": ["xianxia", "cultivation"],
+        "difficulty": "hard",
+        "prerequisites": ["需要完整的境界体系设定", "需要明确宗门/势力关系"],
+        "suitableFor": ["穿越修仙", "宗门争斗", "天道求索"],
+        "notSuitableFor": ["现代都市", "纯搞笑"]
+      }
+    },
+    {
+      "id": "dushi-rebirth-revenge",
+      "name": "都市重生复仇",
+      "genre": "dushi",
+      "description": "都市重生 + 冷静克制文风 + 现代商战基底",
+      "author": "vivy1024",
+      "tags": ["都市", "重生", "复仇", "商战"],
+      "version": "1.0.0",
+      "bundle": {
+        "promptInjection": "使用冷静克制的叙述语言，围绕重生者利用前世记忆布局复仇展开，重点检查时间线一致性、商业逻辑合理性和人物动机可信度。",
+        "toneId": "austere-pragmatic",
+        "settingBaseId": "modern-urban-commercial",
+        "logicRiskIds": ["timeline-consistency", "economy-resource", "character-motivation", "institution-response"],
+        "compatibleGenres": ["dushi", "reborn"],
+        "difficulty": "medium",
+        "prerequisites": ["需要明确重生时间点和前世关键事件"],
+        "suitableFor": ["商战复仇", "重生逆袭", "都市权谋"],
+        "notSuitableFor": ["轻松日常", "纯爱情"]
+      }
+    },
+    {
+      "id": "xuanhuan-system-flow",
+      "name": "玄幻系统流",
+      "genre": "xuanhuan",
+      "description": "玄幻系统流 + 爽快节奏文风 + 异世界冒险基底",
+      "author": "vivy1024",
+      "tags": ["玄幻", "系统", "升级", "爽文"],
+      "version": "1.0.0",
+      "bundle": {
+        "promptInjection": "使用爽快明快的叙述节奏，围绕系统辅助、等级提升、打脸装逼展开，重点检查系统规则一致性、升级节奏合理性和金手指不过度膨胀。",
+        "toneId": "energetic-direct",
+        "settingBaseId": "fantasy-otherworld",
+        "logicRiskIds": ["power-system-consistency", "character-motivation", "pacing-monotony"],
+        "compatibleGenres": ["xuanhuan", "system"],
+        "difficulty": "easy",
+        "prerequisites": ["需要设计系统面板和升级规则"],
+        "suitableFor": ["系统升级", "异界冒险", "打脸爽文"],
+        "notSuitableFor": ["严肃文学", "慢热剧情"]
+      }
+    },
+    {
+      "id": "apocalypse-survival",
+      "name": "末日生存",
+      "genre": "apocalypse",
+      "description": "末日废土 + 紧张压迫文风 + 资源匮乏生存基底",
+      "author": "vivy1024",
+      "tags": ["末日", "生存", "废土", "丧尸"],
+      "version": "1.0.0",
+      "bundle": {
+        "promptInjection": "使用紧张压迫的叙述氛围，围绕资源争夺、人性考验、生存抉择展开，重点检查资源消耗逻辑、势力平衡和角色道德灰度。",
+        "toneId": "tense-oppressive",
+        "settingBaseId": "post-apocalyptic-wasteland",
+        "logicRiskIds": ["economy-resource", "character-motivation", "institution-response", "survival-logic"],
+        "compatibleGenres": ["apocalypse"],
+        "difficulty": "medium",
+        "prerequisites": ["需要明确末日类型（丧尸/核战/异变）和资源体系"],
+        "suitableFor": ["末日求生", "废土探索", "人性实验"],
+        "notSuitableFor": ["轻松日常", "纯爱情"]
+      }
+    },
+    {
+      "id": "farming-development",
+      "name": "种田经营",
+      "genre": "farming",
+      "description": "种田经营 + 温馨治愈文风 + 乡村/领地发展基底",
+      "author": "vivy1024",
+      "tags": ["种田", "经营", "发展", "治愈"],
+      "version": "1.0.0",
+      "bundle": {
+        "promptInjection": "使用温馨舒缓的叙述节奏，围绕领地建设、资源积累、人际关系展开，重点检查经济体系合理性、发展节奏和配角塑造。",
+        "toneId": "warm-healing",
+        "settingBaseId": "rural-territory-development",
+        "logicRiskIds": ["economy-resource", "pacing-monotony", "character-motivation"],
+        "compatibleGenres": ["farming"],
+        "difficulty": "easy",
+        "prerequisites": ["需要设计经济/资源体系和发展阶段"],
+        "suitableFor": ["领地建设", "田园生活", "慢节奏发展"],
+        "notSuitableFor": ["快节奏战斗", "黑暗题材"]
+      }
+    }
+  ]
+}
